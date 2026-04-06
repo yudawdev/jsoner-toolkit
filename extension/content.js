@@ -256,7 +256,7 @@
             <header class="jsoner-header">
                 <h1 class="jsoner-page-title" id="jsoner-page-title" data-i18n="formatTitle">Format JSON</h1>
                 <div class="jsoner-header-actions">
-                    <a href="https://github.com/yudawdev/jsoner" target="_blank" class="jsoner-header-link" title="Open GitHub Repository">
+                    <a href="https://github.com/yudawdev/jsoner-toolkit" target="_blank" class="jsoner-header-link" title="Open GitHub Repository">
                         <span>↗</span>
                     </a>
                     <button class="jsoner-icon-btn" id="jsoner-lang-toggle" title="Switch Language">
@@ -494,7 +494,7 @@
                         <div class="jsoner-about-info">
                             <p><strong>JSONer</strong> v1.0.0</p>
                             <p data-i18n="aboutDesc">JSON toolkit for developers.</p>
-                            <a href="https://github.com/yudawdev/jsoner" target="_blank" class="jsoner-about-link" data-i18n="githubRepo">GitHub Repo</a>
+                            <a href="https://github.com/yudawdev/jsoner-toolkit" target="_blank" class="jsoner-about-link" data-i18n="githubRepo">GitHub Repo</a>
                             <a href="https://jsoner.dev" target="_blank" class="jsoner-about-link" data-i18n="websiteLink">Website</a>
                         </div>
                     </div>

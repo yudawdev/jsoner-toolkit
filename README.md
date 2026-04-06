@@ -13,9 +13,13 @@ This repository is now in **archived / maintenance mode**.
 ## Links
 
 - Website: https://jsoner.dev
-- GitHub repository: https://github.com/yudawdev/jsoner
-- Issues: https://github.com/yudawdev/jsoner/issues
+- GitHub repository: https://github.com/yudawdev/jsoner-toolkit
+- Issues: https://github.com/yudawdev/jsoner-toolkit/issues
 - Chrome extension: https://chromewebstore.google.com/detail/jsoner-json-toolkit/pdahnlmnmkiggkclhmfbnnlmonakofom
+
+## Screenshot
+
+![JSONer interface](docs/assets/jsoner-app-screenshot.svg)
 
 ## Features
 
@@ -38,7 +42,7 @@ This repository is now in **archived / maintenance mode**.
 ## Project Layout
 
 ```text
-json-tools/
+jsoner-toolkit/
 ├── README.md
 ├── LICENSE
 ├── docs/plans/
