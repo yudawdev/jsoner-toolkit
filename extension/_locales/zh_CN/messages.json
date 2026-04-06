@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "JSONer - JSON 工具箱",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "一款美观强大的 JSON 格式化、验证和开发者工具箱",
+    "description": "The description of the extension"
+  }
+}

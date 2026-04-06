@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    /* 浅色模式 - 使用深色花括号 */
+    @media (prefers-color-scheme: light) {
+      .brace-left { fill: #1E40AF; }
+      .brace-right { fill: #3B82F6; }
+    }
+    /* 深色模式 - 使用浅色花括号 */
+    @media (prefers-color-scheme: dark) {
+      .brace-left { fill: #3B82F6; }
+      .brace-right { fill: #60A5FA; }
+    }
+  </style>
+
+  <!-- 左花括号 { -->
+  <path class="brace-left" d="M35,10 C30,10 28,12 28,17 L28,35 C28,39 26,41 22,41 L22,45 C26,45 28,47 28,51 L28,69 C28,74 30,76 35,76 L38,76 L38,72 L35,72 C33,72 32,71 32,69 L32,51 C32,45 30,42 25,40 C30,38 32,35 32,29 L32,17 C32,15 33,14 35,14 L38,14 L38,10 Z"/>
+
+  <!-- 右花括号 } -->
+  <path class="brace-right" d="M65,10 C70,10 72,12 72,17 L72,35 C72,39 74,41 78,41 L78,45 C74,45 72,47 72,51 L72,69 C72,74 70,76 65,76 L62,76 L62,72 L65,72 C67,72 68,71 68,69 L68,51 C68,45 70,42 75,40 C70,38 68,35 68,29 L68,17 C68,15 67,14 65,14 L62,14 L62,10 Z"/>
+</svg>

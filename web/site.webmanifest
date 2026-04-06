@@ -1,0 +1,20 @@
+{
+  "name": "JSONer - Professional JSON Toolkit",
+  "short_name": "JSONer",
+  "description": "Format, validate, and beautify JSON with the most powerful toolkit for developers. Features real-time validation, syntax highlighting, minify, escape, and tree view.",
+  "icons": [
+    {
+      "src": "logo-light.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#2563EB",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "categories": ["productivity", "developer tools", "utilities"],
+  "orientation": "any"
+}

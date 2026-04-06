@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "JSONer - JSON Toolkit",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "A beautiful and powerful JSON formatter, validator, and toolkit for developers",
+    "description": "The description of the extension"
+  }
+}

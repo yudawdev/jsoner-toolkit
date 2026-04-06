@@ -1,0 +1,1087 @@
+/* JSONer Chrome Extension - Content Script Styles */
+/* Side Panel that stays on the right side of the page */
+
+#jsoner-wrapper {
+    position: fixed;
+    top: 0;
+    right: -480px;
+    width: 480px;
+    height: 100vh;
+    z-index: 2147483647;
+    transition: right 0.3s ease;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    box-sizing: border-box;
+}
+
+#jsoner-wrapper.jsoner-open {
+    right: 0;
+}
+
+#jsoner-wrapper * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Panel Container */
+.jsoner-panel {
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+.jsoner-panel.jsoner-dark {
+    background: #111827;
+}
+
+.jsoner-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Sidebar */
+.jsoner-sidebar {
+    width: 110px;
+    min-width: 110px;
+    background: #f8fafc;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.jsoner-dark .jsoner-sidebar {
+    background: #0f172a;
+    border-right-color: #1e293b;
+}
+
+.jsoner-sidebar-header {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.jsoner-dark .jsoner-sidebar-header {
+    border-bottom-color: #1e293b;
+}
+
+.jsoner-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.jsoner-logo:hover {
+    opacity: 0.8;
+}
+
+.jsoner-logo-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.jsoner-dark .jsoner-logo-icon .brace-left {
+    fill: #3B82F6;
+}
+
+.jsoner-dark .jsoner-logo-icon .brace-right {
+    fill: #60A5FA;
+}
+
+.jsoner-logo-text {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+/* Navigation */
+.jsoner-nav {
+    flex: 1;
+    padding: 8px 6px;
+    overflow-y: auto;
+}
+
+.jsoner-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+    margin-bottom: 2px;
+    cursor: pointer;
+    /* Button reset */
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+}
+
+.jsoner-dark .jsoner-nav-item {
+    color: #94a3b8;
+}
+
+.jsoner-nav-item:hover {
+    background: rgba(37, 99, 235, 0.08);
+    color: #2563eb;
+}
+
+.jsoner-nav-item.active {
+    background: rgba(37, 99, 235, 0.12);
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.jsoner-icon {
+    font-size: 12px;
+    width: 16px;
+    text-align: center;
+    font-style: normal;
+}
+
+.jsoner-nav-divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 8px 6px;
+}
+
+.jsoner-dark .jsoner-nav-divider {
+    background: #1e293b;
+}
+
+/* Main Content */
+.jsoner-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.jsoner-dark .jsoner-main {
+    background: #111827;
+}
+
+/* Header */
+.jsoner-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+    min-height: 48px;
+}
+
+.jsoner-dark .jsoner-header {
+    background: #111827;
+    border-bottom-color: #1e293b;
+}
+
+.jsoner-page-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-page-title {
+    color: #f9fafb;
+}
+
+.jsoner-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.jsoner-icon-btn {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #64748b;
+    font-size: 14px;
+    transition: all 0.15s ease;
+}
+
+.jsoner-dark .jsoner-icon-btn {
+    color: #94a3b8;
+}
+
+.jsoner-icon-btn:hover {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.jsoner-dark .jsoner-icon-btn:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.jsoner-lang-text {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.jsoner-header-link {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #64748b;
+    font-size: 14px;
+    transition: all 0.15s ease;
+}
+
+.jsoner-dark .jsoner-header-link {
+    color: #94a3b8;
+}
+
+.jsoner-header-link:hover {
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+}
+
+.jsoner-close-btn {
+    margin-left: 4px;
+}
+
+.jsoner-close-btn:hover {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+/* Pages */
+.jsoner-page {
+    display: none;
+    flex: 1;
+    overflow: hidden;
+    padding: 12px;
+}
+
+.jsoner-page.active {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Editor Container */
+.jsoner-editor-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    min-height: 0;
+}
+
+.jsoner-editor-panel {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.jsoner-dark .jsoner-editor-panel {
+    border-color: #1e293b;
+    background: #1f2937;
+}
+
+.jsoner-input-panel,
+.jsoner-output-panel {
+    flex: 1;
+    min-height: 100px;
+}
+
+.jsoner-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    background: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.jsoner-dark .jsoner-panel-header {
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom-color: #1e293b;
+}
+
+.jsoner-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+}
+
+.jsoner-dark .jsoner-panel-title {
+    color: #94a3b8;
+}
+
+.jsoner-status-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #94a3b8;
+}
+
+.jsoner-status-dot.success {
+    background: #10b981;
+}
+
+.jsoner-status-dot.error {
+    background: #ef4444;
+}
+
+.jsoner-panel-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.jsoner-size-badge {
+    font-size: 10px;
+    font-weight: 500;
+    color: #64748b;
+    background: rgba(0, 0, 0, 0.06);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.jsoner-dark .jsoner-size-badge {
+    color: #94a3b8;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.jsoner-action-btn {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #64748b;
+    font-size: 14px;
+    transition: all 0.15s ease;
+}
+
+.jsoner-dark .jsoner-action-btn {
+    color: #94a3b8;
+}
+
+.jsoner-action-btn:hover {
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+}
+
+/* Editor Wrapper */
+.jsoner-editor-wrapper {
+    flex: 1;
+    position: relative;
+    min-height: 0;
+}
+
+.jsoner-editor-wrapper textarea {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    padding: 10px;
+    font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    resize: none;
+    outline: none;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-editor-wrapper textarea {
+    color: #e5e7eb;
+}
+
+.jsoner-editor-wrapper textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* Output Wrapper */
+.jsoner-output-wrapper {
+    flex: 1;
+    position: relative;
+    overflow: auto;
+    min-height: 0;
+}
+
+.jsoner-json-viewer {
+    font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 10px;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-json-viewer {
+    color: #e5e7eb;
+}
+
+.jsoner-empty-state {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #9ca3af;
+    pointer-events: none;
+}
+
+.jsoner-empty-state.jsoner-hidden {
+    display: none;
+}
+
+.jsoner-empty-icon {
+    font-size: 24px;
+    opacity: 0.3;
+}
+
+.jsoner-empty-state span:last-child {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+/* Error Bar */
+.jsoner-error-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    background: #fef2f2;
+    border-top: 1px solid #fecaca;
+    color: #ef4444;
+    font-size: 11px;
+}
+
+.jsoner-dark .jsoner-error-bar {
+    background: rgba(239, 68, 68, 0.1);
+    border-top-color: rgba(239, 68, 68, 0.2);
+}
+
+.jsoner-error-bar.jsoner-hidden {
+    display: none;
+}
+
+/* Action Buttons */
+.jsoner-action-buttons {
+    display: flex;
+    gap: 6px;
+    padding: 0 2px;
+}
+
+.jsoner-action-buttons.jsoner-single {
+    justify-content: center;
+}
+
+.jsoner-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.jsoner-btn-primary {
+    background: #2563eb;
+    color: white;
+    flex: 1;
+}
+
+.jsoner-btn-primary:hover {
+    background: #1d4ed8;
+}
+
+.jsoner-btn-secondary {
+    background: #f3f4f6;
+    color: #1f2937;
+    border: 1px solid #e5e7eb;
+}
+
+.jsoner-dark .jsoner-btn-secondary {
+    background: #1f2937;
+    color: #e5e7eb;
+    border-color: #374151;
+}
+
+.jsoner-btn-secondary:hover {
+    background: #e5e7eb;
+}
+
+.jsoner-dark .jsoner-btn-secondary:hover {
+    background: #374151;
+}
+
+/* Quick Actions */
+.jsoner-quick-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.jsoner-quick-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border: none;
+    background: transparent;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.jsoner-dark .jsoner-quick-btn {
+    color: #94a3b8;
+}
+
+.jsoner-quick-btn:hover {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+.jsoner-dark .jsoner-quick-btn:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* Simple Editor */
+.jsoner-simple-editor {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.jsoner-simple-editor .jsoner-editor-panel {
+    flex: 1;
+}
+
+/* Validate */
+.jsoner-validate-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.jsoner-validate-container .jsoner-full-height {
+    flex: 1;
+}
+
+.jsoner-validate-result {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 14px;
+    min-height: 60px;
+}
+
+.jsoner-dark .jsoner-validate-result {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.jsoner-result-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #9ca3af;
+    height: 100%;
+    font-size: 12px;
+}
+
+.jsoner-validate-success {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #10b981;
+    font-weight: 600;
+}
+
+.jsoner-validate-error {
+    color: #ef4444;
+}
+
+.jsoner-error-title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.jsoner-error-detail {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    background: rgba(239, 68, 68, 0.1);
+    padding: 6px 10px;
+    border-radius: 4px;
+    word-break: break-word;
+}
+
+/* History */
+.jsoner-history-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.jsoner-history-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 13px;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-history-header {
+    color: #f9fafb;
+}
+
+.jsoner-text-btn {
+    border: none;
+    background: transparent;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.15s ease;
+}
+
+.jsoner-text-btn.jsoner-danger {
+    color: #ef4444;
+}
+
+.jsoner-text-btn.jsoner-danger:hover {
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.jsoner-history-list {
+    flex: 1;
+    overflow-y: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.jsoner-dark .jsoner-history-list {
+    border-color: #374151;
+}
+
+.jsoner-history-item {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.jsoner-dark .jsoner-history-item {
+    border-bottom-color: #374151;
+}
+
+.jsoner-history-item:hover {
+    background: #f9fafb;
+}
+
+.jsoner-dark .jsoner-history-item:hover {
+    background: #1f2937;
+}
+
+.jsoner-history-item:last-child {
+    border-bottom: none;
+}
+
+.jsoner-history-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.jsoner-history-time {
+    font-size: 10px;
+    color: #9ca3af;
+}
+
+.jsoner-history-delete {
+    border: none;
+    background: transparent;
+    padding: 2px 4px;
+    cursor: pointer;
+    color: #9ca3af;
+    border-radius: 4px;
+    opacity: 0;
+    transition: all 0.15s ease;
+    font-size: 12px;
+}
+
+.jsoner-history-item:hover .jsoner-history-delete {
+    opacity: 1;
+}
+
+.jsoner-history-delete:hover {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.jsoner-history-preview {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: #64748b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.jsoner-dark .jsoner-history-preview {
+    color: #94a3b8;
+}
+
+.jsoner-empty-history {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 30px;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+/* Settings */
+.jsoner-settings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.jsoner-setting-group {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.jsoner-dark .jsoner-setting-group {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.jsoner-setting-header {
+    padding: 10px 14px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.jsoner-dark .jsoner-setting-header {
+    color: #94a3b8;
+    border-bottom-color: #374151;
+}
+
+.jsoner-setting-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.jsoner-dark .jsoner-setting-item {
+    border-bottom-color: #374151;
+}
+
+.jsoner-setting-item:last-child {
+    border-bottom: none;
+}
+
+.jsoner-setting-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.jsoner-setting-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-setting-label {
+    color: #f9fafb;
+}
+
+.jsoner-setting-desc {
+    font-size: 10px;
+    color: #64748b;
+}
+
+.jsoner-dark .jsoner-setting-desc {
+    color: #94a3b8;
+}
+
+.jsoner-setting-control select {
+    padding: 5px 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    font-size: 11px;
+    background: #ffffff;
+    color: #1f2937;
+    cursor: pointer;
+}
+
+.jsoner-dark .jsoner-setting-control select {
+    background: #111827;
+    border-color: #374151;
+    color: #f9fafb;
+}
+
+.jsoner-about-info {
+    padding: 14px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #1f2937;
+}
+
+.jsoner-dark .jsoner-about-info {
+    color: #e5e7eb;
+}
+
+.jsoner-about-info p {
+    margin-bottom: 6px;
+}
+
+.jsoner-about-link {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.jsoner-about-link:hover {
+    text-decoration: underline;
+}
+
+/* JSON Viewer Styles */
+.jsoner-json-line {
+    display: flex;
+    align-items: flex-start;
+    padding-left: 0;
+}
+
+.jsoner-json-toggle {
+    cursor: pointer;
+    user-select: none;
+    min-width: 14px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+    margin-right: 4px;
+    transition: transform 0.15s ease;
+    font-size: 10px;
+}
+
+.jsoner-json-toggle.collapsed {
+    transform: rotate(-90deg);
+}
+
+.jsoner-json-toggle:hover {
+    color: #2563eb;
+}
+
+.jsoner-json-key {
+    color: #0ea5e9;
+}
+
+.jsoner-dark .jsoner-json-key {
+    color: #38bdf8;
+}
+
+.jsoner-json-string {
+    color: #10b981;
+}
+
+.jsoner-dark .jsoner-json-string {
+    color: #34d399;
+}
+
+.jsoner-json-number {
+    color: #f59e0b;
+}
+
+.jsoner-dark .jsoner-json-number {
+    color: #fbbf24;
+}
+
+.jsoner-json-boolean {
+    color: #8b5cf6;
+}
+
+.jsoner-dark .jsoner-json-boolean {
+    color: #a78bfa;
+}
+
+.jsoner-json-null {
+    color: #ef4444;
+}
+
+.jsoner-dark .jsoner-json-null {
+    color: #f87171;
+}
+
+.jsoner-json-punctuation {
+    color: #64748b;
+}
+
+.jsoner-dark .jsoner-json-punctuation {
+    color: #94a3b8;
+}
+
+.jsoner-json-count {
+    color: #94a3b8;
+    font-style: italic;
+    margin-left: 4px;
+    font-size: 11px;
+}
+
+.jsoner-json-children {
+    padding-left: 20px !important;
+    margin-left: 0 !important;
+}
+
+.jsoner-json-children.collapsed {
+    display: none;
+}
+
+.jsoner-json-pre {
+    white-space: pre-wrap;
+    word-break: break-all;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* Toast */
+.jsoner-toast-container {
+    position: fixed;
+    bottom: 14px;
+    right: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    z-index: 2147483647;
+    pointer-events: none;
+}
+
+.jsoner-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 12px;
+    font-weight: 500;
+    animation: jsoner-slideIn 0.3s ease;
+    transition: all 0.3s ease;
+}
+
+@keyframes jsoner-slideIn {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.jsoner-toast-success {
+    background: #10b981;
+    color: white;
+}
+
+.jsoner-toast-error {
+    background: #ef4444;
+    color: white;
+}
+
+/* Scrollbar */
+.jsoner-panel ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+.jsoner-panel ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.jsoner-panel ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.jsoner-dark .jsoner-panel ::-webkit-scrollbar-thumb {
+    background: #4b5563;
+}
+
+.jsoner-panel ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.jsoner-dark .jsoner-panel ::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;
+}

@@ -1,0 +1,22 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extension build artifacts
+extension/release/
+*.zip
+
+# Store assets (not needed in repo)
+store-assets/
+
+# Node (if added later)
+node_modules/
