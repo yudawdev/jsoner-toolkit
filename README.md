@@ -19,7 +19,7 @@ This repository is now in **archived / maintenance mode**.
 
 ## Screenshot
 
-![JSONer interface](docs/assets/jsoner-app-screenshot.svg)
+![JSONer interface](docs/assets/jsoner-app-screenshot.png)
 
 ## Features
 
